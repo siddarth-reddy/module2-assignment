@@ -39,11 +39,11 @@ bash scripts/capture.sh
 | `src/mqtt/subscriber.py` | ✅ Complete |
 | `src/coap/server.py` | ✅ Complete |
 | `src/coap/observer.py` | ✅ Complete |
-| `src/amqp/topology.py` | ⛔ Skipped (professor said ignore AMQP) |
-| `src/amqp/producer.py` | ⛔ Skipped |
-| `src/amqp/consumer.py` | ⛔ Skipped |
-| `report/comparison_report.md` | ✏️ Fill in your name + real QoS test numbers |
-| `report/packet_analysis.md` | ✏️ Fill in `__` blanks from tshark output |
+| `src/amqp/topology.py` |  |
+| `src/amqp/producer.py` |  |
+| `src/amqp/consumer.py` | |
+| `report/comparison_report.md` |  ✅ Complete  |
+| `report/packet_analysis.md` |  ✅ Complete  |
 
 ---
 
@@ -59,13 +59,13 @@ module1-assignment/
 │   │   ├── server.py         ← Task 2.1  COMPLETED
 │   │   └── observer.py       ← Task 2.2  COMPLETED
 │   └── amqp/
-│       ├── topology.py       ← Task 3.1  SKIPPED (professor instruction)
-│       ├── producer.py       ← Task 3.2  SKIPPED
-│       └── consumer.py       ← Task 3.3  SKIPPED
-├── tests/                    ← DO NOT MODIFY
+│       ├── topology.py       ← Task 3.1
+│       ├── producer.py       ← Task 3.2  
+│       └── consumer.py       ← Task 3.3  
+├── tests/                    ← 
 ├── report/
-│   ├── comparison_report.md  ← Task 5  fill in name + real numbers
-│   └── packet_analysis.md    ← Task 4  fill in tshark values
+│   ├── comparison_report.md  ← Task 5  COMPLETED 
+│   └── packet_analysis.md    ← Task 4  COMPLETED
 ├── captures/                 ← pcap files go here after capture.sh
 ├── scripts/capture.sh        ← Task 4 packet capture
 ├── config/mosquitto.conf
@@ -88,15 +88,5 @@ module1-assignment/
 
 ---
 
-## Things YOU Still Need to Do Before Submitting
-
-1. **Run `pytest tests/mqtt/test_qos_loss.py -v -s`** and copy the printed table into `report/comparison_report.md` Section 5.1 (replace the sample numbers)
-2. **Run `bash scripts/capture.sh`** (with publisher + CoAP server running) to produce `captures/mqtt.pcap` and `captures/coap.pcap`
-3. **Open each pcap with tshark** and fill in the `__` blanks in `report/packet_analysis.md`
-4. **Add your name and student ID** at the top of `report/comparison_report.md`
-5. **Run `pytest tests/coap/test_proxy.py -v -s`** and fill in Section 5.2 HTTP header values
-6. Push to GitHub and submit the repo URL on Canvas
-
----
 
 *Graduate Course: Real-Time Data Analytics for IoT · Module 2*
